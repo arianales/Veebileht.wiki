@@ -11,6 +11,7 @@ Karen
 ## Milline on tiimisisene tööjaotus?
 Koos kogusime ideid ja panime plaani paika, et kes mida teeb. 
 Esilehte tegime kõik koos.
+
 Annabel - broneeringute leht, header
 Ariana - piltidega slaider, menüü,  
 Karen - võta ühendust leht, phpmailer, 
