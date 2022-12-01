@@ -13,5 +13,7 @@ Koos kogusime ideid ja panime plaani paika, et kes mida teeb.
 Esilehte tegime kõik koos.
 
 Annabel - broneeringute leht, header
-Ariana - piltidega slaider, menüü,  
+
+Ariana - piltidega slaider, menüü, põhifail (info, kontaktid, kaart)
+  
 Karen - võta ühendust leht, phpmailer, 
